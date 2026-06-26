@@ -98,7 +98,7 @@ DB_USERNAME=root
 DB_PASSWORD=
 
 API_BASE_URL=https://api.example.com
-API_KEY=github_commit_history_never_lies
+#INFO_API=/index
 ```
 
 ---
